@@ -1,0 +1,12 @@
+
+fastapi
+uvicorn[standard]
+sqlalchemy
+psycopg[binary]
+python-dotenv
+python-multipart
+pypdf
+groq
+resend
+PyJWT
+pwdlib[argon2]
