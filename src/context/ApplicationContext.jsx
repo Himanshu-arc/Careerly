@@ -9,7 +9,7 @@ import { useLocation } from "react-router-dom";
 
 const ApplicationContext = createContext();
 
-const API_URL = "http://127.0.0.1:8000";
+const API_URL = "http://https://careerly-rxyn.onrender.com";
 
 export function ApplicationProvider({ children }) {
   const [applications, setApplications] = useState([]);

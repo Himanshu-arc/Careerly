@@ -43,7 +43,7 @@ function ResetPassword() {
 
     try {
       const response = await fetch(
-        "http://127.0.0.1:8000/reset-password",
+        "http://https://careerly-rxyn.onrender.com/reset-password",
         {
           method: "POST",
           headers: {

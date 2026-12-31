@@ -133,7 +133,7 @@ function JobMatcher() {
       }
 
       const response = await fetch(
-        "http://127.0.0.1:8000/job-matcher/search",
+        "http://https://careerly-rxyn.onrender.com/job-matcher/search",
         {
           method: "POST",
           headers: {
