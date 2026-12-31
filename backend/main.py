@@ -74,7 +74,8 @@ if RESEND_API_KEY:
 # React frontend connection
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["https://localhost:5173"],
+    allow_origins=["https://localhost:5173",
+      "https://careerly-psi.vercel.app",]
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
