@@ -75,7 +75,7 @@ if RESEND_API_KEY:
 app.add_middleware(
     CORSMiddleware,
     allow_origins=["https://localhost:5173",
-      "https://careerly-psi.vercel.app",]
+      "https://careerly-psi.vercel.app",],
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
