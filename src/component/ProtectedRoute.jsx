@@ -17,7 +17,7 @@ function ProtectedRoute() {
       }
 
       try {
-        const response = await fetch("http://https://careerly-rxyn.onrender.com/me", {
+        const response = await fetch("https://careerly-rxyn.onrender.com/me", {
           headers: {
             Authorization: `Bearer ${token}`,
           },

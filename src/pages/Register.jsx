@@ -45,7 +45,7 @@ const [showConfirmPassword, setShowConfirmPassword] = useState(false);
     setLoading(true);
 
     try {
-      const response = await fetch("http://https://careerly-rxyn.onrender.com/register", {
+      const response = await fetch("https://careerly-rxyn.onrender.com/register", {
         method: "POST",
         headers: {
           "Content-Type": "application/json"

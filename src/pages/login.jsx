@@ -19,7 +19,7 @@ function Login() {
     setLoading(true);
 
     try {
-      const response = await fetch("http://https://careerly-rxyn.onrender.com/login", {
+      const response = await fetch("https://careerly-rxyn.onrender.com/login", {
         method: "POST",
         headers: {
           "Content-Type": "application/json"

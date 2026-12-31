@@ -219,7 +219,7 @@ JWT_SECRET_KEY=your_secret_key
 GROQ_API_KEY=your_groq_api_key
 RESEND_API_KEY=your_resend_api_key
 EMAIL_FROM=your_verified_sender_email
-FRONTEND_URL=http://localhost:5173
+FRONTEND_URL=https://localhost:5173
 ```
 
 Never upload your `.env` file or expose API keys publicly.

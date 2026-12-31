@@ -27,7 +27,7 @@ function Resume() {
       formData.append("file", file);
 
       const response = await fetch(
-        "http://https://careerly-rxyn.onrender.com/analyze-resume",
+        "https://careerly-rxyn.onrender.com/analyze-resume",
         {
           method: "POST",
           body: formData,

@@ -17,7 +17,7 @@ function ForgotPassword() {
 
     try {
       const response = await fetch(
-        "http://https://careerly-rxyn.onrender.com/forgot-password",
+        "https://careerly-rxyn.onrender.com/forgot-password",
         {
           method: "POST",
           headers: {
